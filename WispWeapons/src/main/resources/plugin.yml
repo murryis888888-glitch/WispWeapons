@@ -1,0 +1,12 @@
+name: WispWeapons
+version: '1.0'
+main: wisp.WispWeapons
+api-version: '1.21'
+commands:
+  wisp:
+    description: Wisp weapons
+    usage: /wisp [give <item> | free <player> | unrestrict <player>]
+    permission: wisp.admin
+permissions:
+  wisp.admin:
+    default: op
